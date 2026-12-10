@@ -1,0 +1,41 @@
+# ==========================================
+# Makefile / GCC / MinGW / Linux artifacts
+# ==========================================
+/build/
+/bin/
+/lib/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+
+# ==========================================
+# Visual Studio / MSVC build artifacts & cache
+# ==========================================
+msvc/.vs/
+msvc/bin/
+msvc/build/
+msvc/obj/
+*.user
+*.suo
+*.sln.docstates
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+*.ipch
+*.tlog
+
+# ==========================================
+# OS & Editor temporary files
+# ==========================================
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
