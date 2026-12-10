@@ -13,8 +13,6 @@
 
 # tmdbclient
 
-[Español](README.es.md) | **English**
-
 A modern, high-performance **C++17** client library for [The Movie Database (TMDB) API v3](https://themoviedb.org), built on top of **Boost** (`Beast`, `Asio`, `JSON`, `URL`) and **OpenSSL**.
 
 Designed for multi-threaded applications, `tmdbclient` provides persistent HTTPS connection pooling, asynchronous TTL-cached DNS resolution, automatic exponential backoff with full jitter for rate limits, strongly-typed JSON mapping, and direct binary image streaming to memory or disk.
